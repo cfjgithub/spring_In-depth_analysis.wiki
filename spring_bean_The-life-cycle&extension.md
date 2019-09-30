@@ -11,7 +11,30 @@ Spring Bean生命周期回调
 Spring Bean生命周期回调方法
   1:初始化Bean之后回调方法
   2:预摧毁Bean前调用方法
-在Spring bean生命周期中，初始化后回调方法是-
+在Spring bean生命周期中，初始化后回调方法是
+  1：InitializingBean回调接口提供了一个afterPropertiesSet()方法，可用于初始化工作。
+  2：使用@PostConstruct注释的方法
+  3：定制的init()方法
+在Spring bean生命周期中，预销毁回调方法是
+ 1： DisposbeanBean 回调接口提供了一个方法destroy()，该方法允许bean在包含它的容器被销毁时获得回调。
+ 2： 使用@PreDestroy注释的方法
+ 3： 自定义 destroy方法
+Spring bean生命周期回调方法的执行顺序
+  如果为同一个bean配置了多个生命周期回调，则调用不同的初始化方法，它们的执行顺序是:
+   使用@PostConstruct注解的方法->由InitializingBean回调接口定义的afterPropertiesSet()的方法->自定义的init()方法
+  摧毁方法调用的顺序  
+     使用@PreDestory注解的方法->有DisposableBean回调接口提供的destroy()方法->自定义的destroy方法
+applicationcontext - ware和BeanNameAware接口的回调在设置bean属性之后调用，但在初始化回调(如InitializingBean或自定义init-method)之前调用
+
+
+
+
+
+
+
+
+
+
 
 
     
