@@ -4,7 +4,7 @@
    ![aa](https://github.com/cfjgithub/spring_In-depth_analysis/blob/master/Bean%20%E7%94%9F%E5%91%BD%E5%91%A8%E6%9C%9F.svg)
 
 # Spring Bean生命周期回调
->    为了与管理的Bean的生命周期相结合，以及定义Bean，Spring Framework 提供了大量的接口
+ ## 回调方式
 >      1：Lifecycle Callbacks
 >      2：ApplicationContextAware and BeanNameAware
 >      3：Other Aware Interfaces
