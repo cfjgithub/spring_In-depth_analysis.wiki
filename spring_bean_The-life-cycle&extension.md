@@ -27,7 +27,7 @@
    2：Bean生命周期摧毁回调执行顺序
 >   使用@PreDestory注解的方法->有DisposableBean回调接口提供的destroy()方法->自定义的destroy方法
 
-**applicationcontext - ware和BeanNameAware接口的回调在设置bean属性之后调用，但在初始化回调(如InitializingBean或自定义init-method)之前调用**
+**Applicationcontext - ware和BeanNameAware接口的回调在设置bean属性之后调用，但在初始化回调(如InitializingBean或自定义init-method)之前调用**
 
 
 
